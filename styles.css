@@ -1,0 +1,6 @@
+body{font-family:Arial;max-width:900px;margin:20px auto;padding:10px}
+input,button{padding:8px;margin:6px}
+img{max-width:150px;display:block}
+.gallery{display:flex;flex-wrap:wrap;gap:10px}
+.thumb{border:1px solid #ddd;padding:8px}
+.err{background:#fdeaea;padding:8px}
